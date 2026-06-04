@@ -1,0 +1,20 @@
+n,m=map(int,input().split())
+a=list(map(int,input().split()))
+b=list(map(int,input().split()))
+a.sort()
+b.sort()
+b.reverse()
+k=n-m
+a=a[k:n]
+b=b[0:k+1]
+print(a)
+print(b)
+d=[]
+d1=[]
+p1=0
+p2=0
+for i in range(len(a)):
+    d.append(a[p1]+b[p2])
+    p1+=1
+    p2+=1
+print(min(d),(max(d)-min(d)))

@@ -1,0 +1,10 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+
+int main(){
+	int c;
+	cin >> c;
+	double rs = (1.0*2c*9/5)+32;
+	cout << fixed << setprecision(2) << rs;
+}

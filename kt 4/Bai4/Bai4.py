@@ -1,0 +1,6 @@
+fi=open('Bai4.inp')
+fo=open('Bai4.out','w')
+k=fi.readline()
+n=fi.readline()
+fi.close()
+fo.close()

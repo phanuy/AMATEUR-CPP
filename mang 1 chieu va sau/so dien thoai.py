@@ -1,0 +1,5 @@
+n=int(input())
+s=input()
+tam=s.count('8')
+kq=min(tam,n//11)
+print(kq)

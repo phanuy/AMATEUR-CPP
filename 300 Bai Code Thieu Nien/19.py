@@ -1,0 +1,9 @@
+a,b,c=map(int,input().split())
+x,y,z=map(int,input().split())
+s=a*3600+b*60+c
+s1=(x*3600+y*60+z)-s
+gio=s1//3600
+giay=s1%3600
+phut=(s1%3600)//60
+giay=s1%60
+print(gio,phut,giay)
